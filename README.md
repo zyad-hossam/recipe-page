@@ -9,10 +9,6 @@ This is my solution to the [Recipe page challenge on Frontend Mentor](https://ww
 - [Author](#author)
 ## Overview
  
-### Screenshot
- 
-![Screenshot of my recipe page](./screenshot.jpg)
- 
 ### Links
  
 - Solution URL: [GitHub repository](https://github.com/zyad-hossam/REPO-NAME)
