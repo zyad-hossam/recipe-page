@@ -1,0 +1,132 @@
+@font-face {
+  font-family: "Young Serif";
+  src: url(../assets/fonts/young-serif/YoungSerif-Regular.ttf);
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url(../assets/fonts/outfit/static/Outfit-Regular.ttf);
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url(../assets/fonts/outfit/static/Outfit-SemiBold.ttf);
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url(../assets/fonts/outfit/static/Outfit-Bold.ttf);
+  font-weight: 700;
+  font-display: swap;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Stone100: hsl(30, 54%, 90%);
+  --Stone150: hsl(30, 18%, 87%);
+  --Stone600: hsl(30, 10%, 34%);
+  --Stone900: hsl(24, 5%, 18%);
+  --Brown800: hsl(14, 45%, 36%);
+  --Rose800: hsl(332, 51%, 32%);
+  --Rose50: hsl(330, 100%, 98%);
+}
+
+html {
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--Stone600);
+}
+
+.recipe {
+  max-width: 46rem;
+  background-color: var(--White);
+}
+
+.recipe img {
+  width: 100%;
+}
+
+.reading {
+  padding: 2rem;
+}
+
+.title {
+  font-size: 2.25rem;
+  line-height: 1.2;
+  color: var(--Stone900);
+  font-family: "Young Serif";
+  font-weight: 400;
+}
+
+section h2 {
+    color: var(--Rose800);
+    font-family: "Outfit";
+    font-weight: 600;
+  font-size: 1.75rem;
+  color: var(--Brown800);
+  font-family: "Young Serif";
+  font-weight: 400;
+}
+
+.preparation {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background-color: var(--Rose50);
+}
+.preparation .preparation-time {
+  font-size: 1.25rem;
+}
+
+.nutrition {
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,td{
+    padding: .75rem 0;
+    padding-left: 2rem;
+}
+th{
+    text-align: left;
+    font-weight: 400;
+    width: 50%;
+}
+
+tr{
+    border-bottom: 1px solid var(--Stone150);
+}
+tr:last-child {
+  border-bottom: none;
+}
+table td {
+  color: var(--Brown800);
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
